@@ -312,3 +312,6 @@ html.js:not(.no-motion) .reveal,html.js:not(.no-motion) .reveal.in,.reveal{opaci
 .preview-bar a.claim:focus-visible{outline-color:var(--c-accent)}
 .site-footer p a,.site-footer li a{display:inline-block;padding:12px 0;min-height:44px}
 .hero-copy h1{margin-top:0}
+
+/* GC-13: no Fig. or Note labels; a frame without a caption closes its border evenly; trust items centre in their cell */
+.frame:not(:has(figcaption)){padding-bottom:10px}
